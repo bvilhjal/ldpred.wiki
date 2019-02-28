@@ -18,6 +18,12 @@ As many as you want for validation.  However, for the LD reference panel, we sug
 ### It's using too much memory, what to do?
 It's your LD reference panel, it's likely too big.  Try restricting analysis to HapMap 3 SNPs (see flag --only-hm3 in coord step), and subsample individuals down to 5000.  Also set the LD radius accordingly (not too large).
 
+### Can I include related individuals in the validation/target sample?
+Relatedness in the validation/target sample is not a concern, however it is a concern for the LD reference panel.
+
+### I'm having trouble with covariates, can you help me?
+Currently the handling of covariates is not great in LDpred.  I suggest that you rather load the resulting scores and covariates in R, and get final variance explained using glm or lm in R.
+
 ### I emailed you, when will you answer?
 I typically answer LDpred emails in batches, hence a typical waiting time is a week or two or five.  
 
