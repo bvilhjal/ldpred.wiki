@@ -1,10 +1,23 @@
 # LDpred Q and A
 We encourage new questions.
 ### What LD reference panel should I use?
+A reference panel that reflects the LD in the summary statistics that you're using for training.  E.g., if you're using summary stats based on GWAS in individuals of European ancestry, you should use a LD reference panel with individuals of European ancestry, regardless of the ancestry in your validation/target sample.  Also, ideally the LD reference panel should contain unrelated individuals, and enough number of sample to estimate LD accurately.
+
+In summary:
+* LD panel ancestry should match sum stats ancestry, irrespective of target/validation data ancestry.
+* LD panel should contain (relatively) unrelated individuals.
+* LD panel should ideally have at least 2000 individuals (will not work for less than 300 individual).
+* You may run into memory issues if you have more than 5000 individuals, in which case, I suggest you downsample.
 
 ### How many SNPs should I use for LDpred?
+I currently recommend anything between 100K-2M SNPs.  In my experience, using more than 2M SNPs typically reduces the accuracy of the prediction.  And if you're below 100K, you might as well use other simpler methods, such as P+T (pruning + thresholding).  I often suggest users to use the 1.2M HapMap3 SNPs, same as LDscore regression uses (see flag --only-hm3 in coord step).
 
 ### How many individuals should I use for LDpred?
+As many as you want for validation.  However, for the LD reference panel, we suggest that you use between 2000-5000 individuals.  
 
 ### It's using too much memory, what to do?
+It's your LD reference panel, it's likely too big.  Try restricting analysis to HapMap 3 SNPs (see flag --only-hm3 in coord step), and subsample individuals down to 5000.  Also set the LD radius accordingly (not too large).
+
+### I emailed you, when will you answer?
+I typically answer LDpred emails in batches, hence a typical waiting time is a week or two or five.  
 
