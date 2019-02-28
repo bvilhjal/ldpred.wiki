@@ -1,5 +1,5 @@
 # LDpred Q and A
-Please suggest new questions.
+We encourage new questions.
 ### What LD reference panel should I use?
 
 ### How many SNPs should I use for LDpred?
