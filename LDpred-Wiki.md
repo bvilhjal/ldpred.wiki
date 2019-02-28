@@ -18,6 +18,12 @@ As many as you want for validation.  However, for the LD reference panel, we sug
 ### It's using too much memory, what to do?
 It's your LD reference panel, it's likely too big.  Try restricting analysis to HapMap 3 SNPs (see flag --only-hm3 in coord step), and subsample individuals down to 5000.  Also set the LD radius accordingly (not too large).
 
+### Can I get Nagelkerke R2 using LDpred?
+No, currently LDpred does not report Nagelkerke R2.
+
+### What LDpred causal variant fraction should I choose for my final polygenic score?
+I suggest you try all of the polygenic scores on your validation data, and report the accuracy for all of them.  Alternatively, you can put them all in a regression and fit in cross-validation (e.g. in R).
+
 ### Can I include related individuals in the validation/target sample?
 Relatedness in the validation/target sample is not a concern, however it is a concern for the LD reference panel.
 
