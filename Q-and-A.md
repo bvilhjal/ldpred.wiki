@@ -15,7 +15,7 @@ I currently recommend anything between 100K-2M SNPs.  In my experience, using mo
 As many as you want for validation.  However, for the LD reference panel, we suggest that you use between 2000-5000 individuals.  
 
 ### It's using too much memory, what to do?
-It's your LD reference panel, it's likely too big.  Try restricting analysis to HapMap 3 SNPs (see flag --only-hm3 in coord step), and subsample individuals down to 5000.  Also set the LD radius accordingly (not too large).
+It's your LD reference panel, it's likely too big.  Try restricting analysis to HapMap 3 SNPs (see flag --only-hm3 in coord step), and subsample individuals down to 5000.  Also set the LD radius accordingly (not too large).  Alternatively, you could try installing `hickle` ([here](http://telegraphic.github.io/hickle/) ) and set the `--hickle-ld` flag when running `LDpred.py gibbs` or `LDpred.py inf`
 
 ### Can I get Nagelkerke R2 using LDpred?
 No, currently LDpred does not report Nagelkerke R2.
