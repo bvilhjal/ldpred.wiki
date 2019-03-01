@@ -9,7 +9,7 @@ In summary:
 * You may run into memory issues if you have more than 5000 individuals, in which case, I suggest you downsample.
 
 ### How many SNPs should I use for LDpred?
-I currently recommend anything between 100K-2M SNPs.  In my experience, using more than 2M SNPs typically reduces the accuracy of the prediction.  And if you're below 100K, you might as well use other simpler methods, such as P+T (pruning + thresholding).  I often suggest users to use the 1.2M HapMap3 SNPs, same as LDscore regression uses (see flag --only-hm3 in coord step).
+I currently recommend anything between 100K-2M SNPs.  In my experience, using more than 2M SNPs typically reduces the accuracy of the prediction.  And if you're below 100K, you might as well use other simpler methods, such as P+T (pruning + thresholding).  I generally suggest users to use the 1.2M HapMap3 SNPs, same as LDscore regression uses (see flag `--only-hm3` in coord step).
 
 ### How many individuals should I use for LDpred?
 As many as you want for validation.  However, for the LD reference panel, we suggest that you use between 2000-5000 individuals.  
