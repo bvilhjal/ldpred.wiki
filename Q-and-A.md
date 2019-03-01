@@ -1,4 +1,4 @@
-#Questions and Answers for LDpred issues
+# Questions and Answers for LDpred issues
 We encourage new questions.
 ### What LD reference panel should I use?
 A reference panel that reflects the LD in the summary statistics that you're using for training.  E.g., if you're using summary stats based on GWAS in individuals of European ancestry, you should use a LD reference panel with individuals of European ancestry, regardless of the ancestry in your validation/target sample.  Also, ideally the LD reference panel should contain unrelated individuals, and enough number of sample to estimate LD accurately.
