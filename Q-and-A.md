@@ -34,6 +34,15 @@ It’s described here:  [https://www.broadinstitute.org/medical-and-population-g
 
 More specifically, LDpred uses the same set of SNPs as LDscore (Bulik-Sullivan et al., Nat Genet 2015) uses, i.e. [https://data.broadinstitute.org/alkesgroup/LDSCORE/hapmap3_snps.tgz](https://data.broadinstitute.org/alkesgroup/LDSCORE/hapmap3_snps.tgz)
 
+### Can LDpred be applied to binary/case-control traits?
+The short answer is yes.  LDpred assumes converts p-values to z-scores internally, which in case of a binary trait can be thought of some sort of liablity scale. However, it only reports R2 in the score step.
+
+### What do the --f/--p/--r2 flags do in LDpred score?
+They are used to find the files made in the previous step.  They are only necessary if you used non-default values in preceding step.
+
+### If OR are used in sum stats, how does the P+T implementation use them?
+The P+T implementation then uses log OR as effect sizes.
+
 ### I emailed you, when will you answer?
 I typically answer LDpred emails in batches, hence a typical waiting time is a week or two or five.  
 
