@@ -29,6 +29,11 @@ Relatedness in the validation/target sample is not a concern, however it is a co
 ### I'm having trouble with covariates, can you help me?
 Currently the handling of covariates is not great in LDpred.  I suggest that you rather load the resulting scores and covariates in R, and get final variance explained using glm or lm in R.
 
+### Where can I find the Hapmap3 data?
+It’s described here:  [https://www.broadinstitute.org/medical-and-population-genetics/hapmap-3](https://www.broadinstitute.org/medical-and-population-genetics/hapmap-3)
+
+More specifically, LDpred uses the same set of SNPs as LDscore (Bulik-Sullivan et al., Nat Genet 2015) uses, i.e. [https://data.broadinstitute.org/alkesgroup/LDSCORE/hapmap3_snps.tgz](https://data.broadinstitute.org/alkesgroup/LDSCORE/hapmap3_snps.tgz)
+
 ### I emailed you, when will you answer?
 I typically answer LDpred emails in batches, hence a typical waiting time is a week or two or five.  
 
