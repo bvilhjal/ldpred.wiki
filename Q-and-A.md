@@ -77,5 +77,5 @@ They are used to find the files made in the previous step.  They are only necess
 The P+T implementation then uses log OR as effect sizes.
 
 ### I emailed you, when will you answer?
-I typically answer LDpred emails in batches, hence a typical waiting time is a week or two or five.  
+I typically answer LDpred emails in batches, hence a typical waiting time is a week or two or five.  If you're desperate, then email again without LDpred in the title...
 
