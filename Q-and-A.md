@@ -20,24 +20,30 @@ It's your LD reference panel, it's likely too big.  Try restricting analysis to 
 ### What format should my summary stats be in?
 You can use `CUSTOM` to define your own format.  The following pre-defined formats are supported:
 **`LDPRED`**
+
 `CHR     POS     SNP_ID    REF     ALT     REF_FRQ    PVAL    BETA    SE    N`
 `chr1    1020428    rs6687776    C       T       0.85083    0.0587  -0.0100048507289348    0.0100    8000`
 
 **`STANDARD`**
+
 `chr     pos     ref     alt     reffrq  info    rs       pval    effalt`
 `chr1    1020428 C       T       0.85083 0.98732 rs6687776    0.0587  -0.0100048507289348`
 
 **`BASIC`**
+
 `hg19chrc    snpid    a1    a2    bp    or    p       `
 `chr1    rs4951859    C    G    729679    0.97853    0.2083      `
 
 **`PGC`**
+
 `CHR    SNP    BP    A1    A2    FRQ_A_30232    FRQ_U_40578    INFO    OR    SE    P    ngt    Direction    HetISqt    HetChiSq    HetDf    HetPVa`
 `...    `
         
 **`GIANT`**
+
 `MarkerName Allele1 Allele2 Freq.Allele1.HapMapCEU p N`
 `rs10 a c 0.0333 0.8826 78380    `
+
 
 ### Can I get Nagelkerke R2 using LDpred?
 No, currently LDpred does not report Nagelkerke R2.
