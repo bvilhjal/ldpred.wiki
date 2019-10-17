@@ -40,11 +40,13 @@ You can use `CUSTOM` to define your own format.  The following pre-defined forma
 **`PGC`**
 
 `CHR    SNP    BP    A1    A2    FRQ_A_30232    FRQ_U_40578    INFO    OR    SE    P    ngt    Direction    HetISqt    HetChiSq    HetDf    HetPVa`
+
 `...    `
         
 **`GIANT`**
 
 `MarkerName Allele1 Allele2 Freq.Allele1.HapMapCEU p N`
+
 `rs10 a c 0.0333 0.8826 78380    `
 
 
